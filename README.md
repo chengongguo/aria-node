@@ -9,6 +9,6 @@
 支持一键打开：
 
 - Colab：`https://colab.research.google.com/github/chengongguo/aria-node/blob/main/aria-node.ipynb`
-- 魔搭：`https://modelscope.cn/notebooks/github/chengongguo/aria-node/blob/main/aria-node.ipynb`
+- 魔搭：`https://modelscope.cn/notebook/share/github/chengongguo/aria-node/blob/main/aria-node.ipynb`
 
 笔记本里没有任何站点凭据，只有一把可轮换的自助接入密钥；泄露了在控制台「设置」里轮换即可。
